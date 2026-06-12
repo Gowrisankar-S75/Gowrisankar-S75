@@ -48,7 +48,7 @@ Graduated with a Bachelor's degree in Artificial Intelligence & Data Science fro
 
 ## Languages
 
-![Skills](https://skillicons.dev/icons?i=java,js,ts,python,go,c)
+![Skills](https://skillicons.dev/icons?i=java,js,python)
 
 ## Frontend
 
